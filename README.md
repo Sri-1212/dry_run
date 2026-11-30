@@ -12,7 +12,7 @@ DryRun traces code and never gives solutions. It does not provide hints, fixes, 
 
 - Platform: LeetCode problem pages
 - Language: C++
-- Traces: Up to 30 validated steps, with repetitive loop iterations merged
+- Traces: Up to 30 validated steps, with repetitive loop iterations mergedd
 
 ## Install
 
